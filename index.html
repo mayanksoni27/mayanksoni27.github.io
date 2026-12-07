@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayank Soni - Portfolio</title>
+    <!-- Clean Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000000;
+            color: #9ca3af;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.65;
+            font-size: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 24px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 540px;
+            width: 100%;
+        }
+
+        /* Profile Header (Avatar + Username) */
+        .profile-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .avatar {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            object-fit: cover;
+            background-color: #1f2937;
+        }
+
+        .username {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 14px;
+            color: #9ca3af;
+        }
+
+        /* Main Heading */
+        h1 {
+            color: #ffffff;
+            font-size: 21px;
+            font-weight: 600;
+            margin-bottom: 18px;
+            letter-spacing: -0.02em;
+        }
+
+        /* Paragraphs & Highlighted Text */
+        p {
+            margin-bottom: 20px;
+        }
+
+        .highlight {
+            color: #e5e7eb;
+        }
+
+        /* Underlined Links */
+        a {
+            color: #e5e7eb;
+            text-decoration: none;
+            border-bottom: 1px solid #4b5563;
+            padding-bottom: 1px;
+            transition: border-color 0.2s ease, color 0.2s ease;
+        }
+
+        a:hover {
+            color: #ffffff;
+            border-bottom-color: #ffffff;
+        }
+
+        /* Bottom Note */
+        .footer-note {
+            font-size: 13px;
+            color: #6b7280;
+            margin-top: 24px;
+        }
+
+        .footer-note a {
+            color: #9ca3af;
+            border-bottom-color: #374151;
+        }
+
+        .footer-note a:hover {
+            color: #e5e7eb;
+            border-bottom-color: #9ca3af;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <!-- 1. अपनी फोटो (profile.jpg) और यूजरनेम यहाँ बदलें -->
+        <div class="profile-header">
+            <img src="profile.jpg" alt="Profile Picture" class="avatar">
+            <span class="username">mayanksoni</span>
+        </div>
+
+        <!-- 2. अपना नाम यहाँ बदलें -->
+        <h1>Hey, I'm Mayank.</h1>
+
+        <!-- 3. अपने बारे में छोटा इंट्रो यहाँ लिखें -->
+        <p>
+            Building <span class="highlight">AI agents</span> and exploring web development by day, experimenting with <span class="highlight">music & design</span> by night. Fueled by coffee and <span class="highlight">good beats</span>.
+        </p>
+
+        <!-- 4. अपने प्रोजेक्ट्स के लिंक और नाम यहाँ डालें -->
+        <p>
+            I've built several cool projects. Most notably, <a href="#" target="_blank">upload soon</a> (a brief description) and <a href="#" target="_blank">Project Two</a>, another awesome tool.
+        </p>
+
+        <!-- 5. अपने सोशल मीडिया लिंक यहाँ अपडेट करें -->
+        <p>
+            Besides building projects, I'm active across platforms. Check out my code on <a href="#" target="_blank">GitHub</a>, follow my updates on <a href="https://x.com/mayanksoni127" target="_blank">X</a>, or connect with me on <a href="https://www.linkedin.com/in/mayank-soni-b36a75367/" target="_blank">LinkedIn</a>.
+        </p>
+
+        <!-- 6. अपने रिज्यूमे का लिंक यहाँ लगाएं -->
+        <p>
+            If you're an HR or looking to collaborate, here's my <a href="#" target="_blank">resume</a>.
+        </p>
+
+        <!-- 7. अपना ईमेल पता यहाँ बदलें -->
+        <p>
+            For contact, mail me at <a href="mailto:yourname@example.com">yourname@example.com</a>.
+        </p>
+
+        <!-- 8. नीचे का नोट -->
+        <p class="footer-note">
+            Please read this before messaging: <a href="https://nohello.net" target="_blank">nohello.net</a>.
+        </p>
+    </main>
+
+</body>
+</html>

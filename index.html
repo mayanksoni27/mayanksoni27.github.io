@@ -6,7 +6,7 @@
   <title>Mayank - The Guy developing crazy stuffs</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   
   <style>
     * {
@@ -18,39 +18,38 @@
     html, body {
       height: 100%;
       width: 100%;
-      overflow: hidden; /* Scroll bilkul band karne ke liye */
-      background-color: #0a0a0a;
+      overflow: hidden;
+      background-color: #0c0c0c;
     }
 
     body {
-      color: #9ca3af;
+      color: #888888;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      font-size: 15px;
+      font-size: 14.5px;
       line-height: 1.75;
-      height: 100dvh; /* Mobile aur PC dono ke viewport mein exact fit */
+      height: 100dvh;
       display: flex;
-      justify-content: center; /* Horizontally center */
-      align-items: center;     /* Vertically exact center */
+      justify-content: center;
+      align-items: center;
       padding: 0 24px;
       -webkit-font-smoothing: antialiased;
     }
 
     .container {
       width: 100%;
-      max-width: 530px;
+      max-width: 520px;
     }
 
-    /* Top Avatar + Handle */
     .header {
       display: flex;
       align-items: center;
       gap: 12px;
-      margin-bottom: 26px;
+      margin-bottom: 24px;
     }
 
     .avatar {
-      width: 34px;
-      height: 34px;
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
       object-fit: cover;
       border: 1px solid #262626;
@@ -58,29 +57,26 @@
 
     .handle {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 13.5px;
+      font-size: 13px;
       color: #737373;
     }
 
-    /* Main Title */
     h1 {
-      color: #f3f4f6;
-      font-size: 21px;
+      color: #ffffff;
+      font-size: 20px;
       font-weight: 700;
       letter-spacing: -0.02em;
       margin-bottom: 18px;
     }
 
-    /* Body Paragraphs */
     p {
       margin-bottom: 18px;
     }
 
-    /* Underlined Links */
     a {
-      color: #e5e7eb;
+      color: #d4d4d4;
       text-decoration: underline;
-      text-decoration-color: #525252;
+      text-decoration-color: #555555;
       text-underline-offset: 4px;
       text-decoration-thickness: 1px;
       transition: color 0.15s ease, text-decoration-color 0.15s ease;
@@ -91,55 +87,54 @@
       text-decoration-color: #ffffff;
     }
 
-    /* Monospace Stats (2.3K, 2.6k, 3.9K) */
     .mono {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 14px;
-      color: #d1d5db;
+      font-size: 13.5px;
+      color: #d4d4d4;
     }
 
-    /* Bold Email */
     .email {
-      color: #f3f4f6;
+      color: #ffffff;
       font-weight: 600;
+      text-decoration: none;
     }
 
-    /* Bottom Note */
+    .email:hover {
+      text-decoration: underline;
+      text-decoration-color: #ffffff;
+    }
+
     .nohello {
       margin-top: 22px;
       margin-bottom: 0;
-      font-size: 12.5px;
-      color: #525252;
+      font-size: 12px;
+      color: #555555;
     }
 
     .nohello a {
-      color: #6b7280;
-      text-decoration-color: #404040;
+      color: #666666;
+      text-decoration-color: #444444;
     }
 
     .nohello a:hover {
-      color: #9ca3af;
+      color: #999999;
     }
 
-    /* Chhoti mobile screen par bhi bina scroll ke fit hone ke liye */
     @media (max-width: 480px) {
       body {
-        font-size: 14px;
+        font-size: 13.5px;
         line-height: 1.65;
         padding: 0 20px;
       }
       .header {
-        margin-bottom: 20px;
+        margin-bottom: 18px;
       }
       h1 {
-        font-size: 19px;
+        font-size: 18px;
         margin-bottom: 14px;
       }
       p {
         margin-bottom: 14px;
-      }
-      .nohello {
-        margin-top: 18px;
       }
     }
   </style>

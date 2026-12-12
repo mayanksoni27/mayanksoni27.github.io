@@ -1,160 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mayank Soni - Portfolio</title>
-    <!-- Clean Fonts: Inter & JetBrains Mono -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-    
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya - Portfolio</title>
+  <style>
+    body {
+      background-color: #000000;
+      color: #a3a3a3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
 
-        html, body {
-            height: 100dvh;
-            width: 100%;
-            overflow: hidden;
-        }
+    .container {
+      max-width: 580px;
+      width: 100%;
+      padding: 90px 24px;
+    }
 
-        body {
-            background-color: #000000;
-            color: #d4d4d8;
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            line-height: 1.55;
-            font-size: 14.5px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 16px 20px;
-            -webkit-font-smoothing: antialiased;
-        }
+    .profile-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
 
-        .container {
-            max-width: 520px;
-            width: 100%;
-        }
+    .avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: #262626;
+      object-fit: cover;
+    }
 
-        /* Profile Header (Avatar + Username) */
-        .profile-header {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-bottom: 12px;
-        }
+    .handle {
+      color: #737373;
+      font-size: 15px;
+    }
 
-        .avatar {
-            width: 30px;
-            height: 30px;
-            border-radius: 50%;
-            object-fit: cover;
-            background-color: #18181b;
-        }
+    h1 {
+      color: #ffffff;
+      font-size: 20px;
+      font-weight: 600;
+      margin: 0 0 18px 0;
+    }
 
-        .username {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 13px;
-            color: #a1a1aa;
-        }
+    p {
+      margin: 0 0 16px 0;
+      font-size: 15px;
+    }
 
-        /* Main Heading */
-        h1 {
-            color: #ffffff;
-            font-size: 19px;
-            font-weight: 600;
-            margin-bottom: 10px;
-            letter-spacing: -0.02em;
-        }
+    a {
+      color: #e5e5e5;
+      text-decoration: underline;
+      text-decoration-color: #525252;
+      text-underline-offset: 4px;
+      transition: text-decoration-color 0.2s;
+    }
 
-        /* Paragraphs & Highlighted Text */
-        p {
-            margin-bottom: 11px;
-        }
+    a:hover {
+      color: #ffffff;
+      text-decoration-color: #ffffff;
+    }
 
-        .highlight {
-            color: #f4f4f5;
-        }
+    .highlight {
+      color: #ffffff;
+      font-weight: 500;
+    }
 
-        /* Underlined Links */
-        a {
-            color: #f4f4f5;
-            text-decoration: underline;
-            text-decoration-color: #71717a;
-            text-underline-offset: 3px;
-            transition: text-decoration-color 0.2s ease, color 0.2s ease;
-        }
+    .footer-note {
+      margin-top: 28px;
+      font-size: 13px;
+      color: #737373;
+    }
 
-        a:hover {
-            color: #ffffff;
-            text-decoration-color: #ffffff;
-        }
-
-        /* Bottom Note */
-        .footer-note {
-            font-size: 12px;
-            color: #71717a;
-            margin-top: 12px;
-            margin-bottom: 0;
-        }
-
-        .footer-note a {
-            color: #a1a1aa;
-            text-decoration-color: #52525b;
-        }
-
-        .footer-note a:hover {
-            color: #f4f4f5;
-            text-decoration-color: #d4d4d8;
-        }
-    </style>
+    .footer-note a {
+      color: #737373;
+    }
+  </style>
 </head>
 <body>
+  <main class="container">
+    <div class="profile-header">
+      <!-- Apni photo ka path yahan dalein -->
+      <img src="avatar.jpg" alt="Profile" class="avatar">
+      <span class="handle">iad1tya</span>
+    </div>
 
-    <main class="container">
-        <!-- 1. अपनी फोटो (profile.jpg) और यूजरनेम यहाँ बदलें -->
-        <div class="profile-header">
-            <img src="profile.jpg" alt="Profile Picture" class="avatar">
-            <span class="username">mayanksoni</span>
-        </div>
+    <h1>Hey, I'm Aditya.</h1>
 
-        <!-- 2. अपना नाम यहाँ बदलें -->
-        <h1>Hey, I'm Mayank.</h1>
+    <p>
+      Solving <a href="#">DSA</a> and chilling with friends by day, 
+      <a href="#">pushing commits</a> by night. Fueled by coffee and <a href="#">music</a>.
+    </p>
 
-        <!-- 3. अपने बारे में छोटा इंट्रो यहाँ लिखें -->
-        <p>
-            Building <span class="highlight">AI agents</span> and exploring web development by day, experimenting with <span class="highlight">ai agents & ai tools</span> by night. Fueled by coffee and <span class="highlight">good beats</span>.
-        </p>
+    <p>
+      I've shipped a lot of projects. Most notably, <a href="#">Echo Music</a> (a viral hit) 
+      and <a href="#">Net Bar</a>, a macOS network monitor.
+    </p>
 
-        <!-- 4. अपने प्रोजेक्ट्स के लिंक और नाम यहाँ डालें -->
-        <p>
-            I've built several cool projects. Most notably, <a href="#" target="_blank">Uploaded Soon</a> (a brief description) and <a href="#" target="_blank">Uploaded Soon</a>, another awesome tool.
-        </p>
+    <p>
+      Besides building projects, I've grown a strong presence across platforms. 
+      On <a href="#">GitHub</a> I have <span class="highlight">2.3K</span> followers, 
+      <span class="highlight">2.6k</span> on <a href="#">X</a>, lead a 
+      <a href="#">Discord community for Echo Music</a> with <span class="highlight">3.9K</span> members 
+      where we collaborate on making Echo Music better.
+    </p>
 
-        <!-- 5. अपने सोशल मीडिया लिंक यहाँ अपडेट करें -->
-        <p>
-            Besides building projects, I'm active across platforms. Check out my code on <a href="#" target="_blank">GitHub</a>, follow my updates on <a href="https://x.com/mayanksoni127" target="_blank">X</a>, or connect with me on <a href="https://www.linkedin.com/in/mayank-soni-b36a75367/" target="_blank">LinkedIn</a>.
-        </p>
+    <p>
+      If you're an HR, here's my <a href="#">resume</a>.
+    </p>
 
-        <!-- 6. अपने रिज्यूमे का लिंक यहाँ लगाएं -->
-        <p>
-            If you're an HR or looking to collaborate, here's my <a href="#" target="_blank">Uploaded Soon</a>.
-        </p>
+    <p>
+      For contact, mail me at <a href="mailto:hello@iad1tya.cyou">hello@iad1tya.cyou</a>.
+    </p>
 
-        <!-- 7. अपना ईमेल पता यहाँ बदलें -->
-        <p>
-            For contact, mail me at <a href="mailto:hello.mayanksoni@gmail.com">hello.mayanksoni@gmail.com</a>.
-        </p>
-
-        <!-- 8. नीचे का नोट -->
-        <p class="footer-note">
-            Please read this before messaging: <a href="https://nohello.net" target="_blank">nohello.net</a>.
-        </p>
-    </main>
-
+    <p class="footer-note">
+      Please read this before messaging: <a href="https://nohello.net" target="_blank">nohello.net</a>.
+    </p>
+  </main>
 </body>
 </html>

@@ -1,65 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aditya - Portfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayank - The Guy developing crazy stuffs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
   <style>
-    body {
-      background-color: #000000;
-      color: #a3a3a3;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.65;
+    * {
       margin: 0;
       padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0a0a0a;
+      color: #9ca3af;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+      min-height: 100vh;
       display: flex;
       justify-content: center;
+      padding: 150px 24px 80px;
+      -webkit-font-smoothing: antialiased;
     }
 
     .container {
-      max-width: 580px;
       width: 100%;
-      padding: 90px 24px;
+      max-width: 530px;
     }
 
-    .profile-header {
+    /* Top Avatar + Handle */
+    .header {
       display: flex;
       align-items: center;
       gap: 12px;
-      margin-bottom: 24px;
+      margin-bottom: 30px;
     }
 
     .avatar {
-      width: 36px;
-      height: 36px;
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
-      background-color: #262626;
       object-fit: cover;
+      border: 1px solid #262626;
     }
 
     .handle {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13.5px;
       color: #737373;
-      font-size: 15px;
     }
 
+    /* Main Title */
     h1 {
-      color: #ffffff;
-      font-size: 20px;
-      font-weight: 600;
-      margin: 0 0 18px 0;
+      color: #f3f4f6;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
     }
 
+    /* Body Paragraphs */
     p {
-      margin: 0 0 16px 0;
-      font-size: 15px;
+      margin-bottom: 20px;
     }
 
+    /* Underlined Links */
     a {
-      color: #e5e5e5;
+      color: #e5e7eb;
       text-decoration: underline;
       text-decoration-color: #525252;
       text-underline-offset: 4px;
-      transition: text-decoration-color 0.2s;
+      text-decoration-thickness: 1px;
+      transition: color 0.15s ease, text-decoration-color 0.15s ease;
     }
 
     a:hover {
@@ -67,61 +84,77 @@
       text-decoration-color: #ffffff;
     }
 
-    .highlight {
-      color: #ffffff;
-      font-weight: 500;
+    /* Monospace Stats (2.3K, 2.6k, 3.9K) */
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      color: #d1d5db;
     }
 
-    .footer-note {
-      margin-top: 28px;
-      font-size: 13px;
-      color: #737373;
+    /* Bold Email */
+    .email {
+      color: #f3f4f6;
+      font-weight: 600;
     }
 
-    .footer-note a {
-      color: #737373;
+    /* Bottom Note */
+    .nohello {
+      margin-top: 26px;
+      font-size: 12.5px;
+      color: #525252;
+    }
+
+    .nohello a {
+      color: #6b7280;
+      text-decoration-color: #404040;
+    }
+
+    .nohello a:hover {
+      color: #9ca3af;
     }
   </style>
 </head>
 <body>
+
   <main class="container">
-    <div class="profile-header">
-      <!-- Apni photo ka path yahan dalein -->
-      <img src="avatar.jpg" alt="Profile" class="avatar">
-      <span class="handle">iad1tya</span>
+    <div class="header">
+      <img src="https://github.com/github.png" alt="Mayank" class="avatar" />
+      <span class="handle">mayanksoni</span>
     </div>
 
-    <h1>Hey, I'm Aditya.</h1>
+    <h1>Hey, I'm Mayank.</h1>
 
     <p>
-      Solving <a href="#">DSA</a> and chilling with friends by day, 
-      <a href="#">pushing commits</a> by night. Fueled by coffee and <a href="#">music</a>.
+      Solving <a href="#" target="_blank">DSA</a> and chilling with friends by day, 
+      <a href="#" target="_blank">pushing commits</a> by night. Fueled by coffee and 
+      <a href="#" target="_blank">music</a>.
     </p>
 
     <p>
-      I've shipped a lot of projects. Most notably, <a href="#">Echo Music</a> (a viral hit) 
-      and <a href="#">Net Bar</a>, a macOS network monitor.
+      I've shipped a lot of projects. Most notably, <a href="#" target="_blank">Project One</a> (a viral hit) 
+      and <a href="#" target="_blank">Project Two</a>, a web application.
     </p>
 
     <p>
-      Besides building projects, I've grown a strong presence across platforms. 
-      On <a href="#">GitHub</a> I have <span class="highlight">2.3K</span> followers, 
-      <span class="highlight">2.6k</span> on <a href="#">X</a>, lead a 
-      <a href="#">Discord community for Echo Music</a> with <span class="highlight">3.9K</span> members 
-      where we collaborate on making Echo Music better.
+      Besides building projects, I've grown a strong presence across platforms. On 
+      <a href="#" target="_blank">GitHub</a> I have <span class="mono">2.3K</span> followers, 
+      <span class="mono">2.6k</span> on <a href="#" target="_blank">X</a>, lead a 
+      <a href="#" target="_blank">Discord community</a> with <span class="mono">3.9K</span> members 
+      where we collaborate on making things better.
     </p>
 
     <p>
-      If you're an HR, here's my <a href="#">resume</a>.
+      If you're an HR, here's my <a href="#" target="_blank">resume</a>.
     </p>
 
     <p>
-      For contact, mail me at <a href="mailto:hello@iad1tya.cyou">hello@iad1tya.cyou</a>.
+      For contact, mail me at <a href="mailto:hello@mayanksoni.cyou" class="email">hello@mayanksoni.cyou</a>.
     </p>
 
-    <p class="footer-note">
-      Please read this before messaging: <a href="https://nohello.net" target="_blank">nohello.net</a>.
+    <p class="nohello">
+      Please read this before messaging: <a href="https://nohello.net/" target="_blank">nohello.net</a>.
     </p>
   </main>
+
 </body>
 </html>

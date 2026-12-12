@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0e0d">
+<title>Aditya - The Guy developing crazy stuffs</title>
+<meta name="description" content="Portfolio of Aditya Yadav (Dev. Aditya Yadav), a developer building open-source projects including Echo Music, Net Bar, and EchoTube.">
+<link rel="icon" href="https://avatars.githubusercontent.com/u/147871321?v=4">
+
+<!-- Fonts: Inter (body) + JetBrains Mono (mono) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..800&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #000;
+    --fg: #fff;
+    --sub: #7a7672;
+    --dim: #2e2c2a;
+    --link: #c5bdb2;
+    --lh: #ede8e2;
+    --font-inter: "Inter", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+  }
+
+  *, :before, :after {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    margin: 0;
+    padding: 0;
+  }
+
+  html, body {
+    background: var(--bg);
+    width: 100%;
+    min-height: 100%;
+    color: var(--fg);
+  }
+
+  body {
+    font-family: var(--font-inter), "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100dvh;
+    padding-block:
+      max(clamp(1.75rem, 5dvh, 3.5rem), env(safe-area-inset-top, 0px))
+      max(clamp(1.75rem, 5dvh, 3.5rem), env(safe-area-inset-bottom, 0px));
+    padding-inline:
+      max(clamp(1.25rem, 5vw, 2.5rem), env(safe-area-inset-left, 0px))
+      max(clamp(1.25rem, 5vw, 2.5rem), env(safe-area-inset-right, 0px));
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(.9375rem, .9rem + .2vw, 1.03125rem);
+    line-height: 1.75;
+    display: flex;
+  }
+
+  main {
+    width: 100%;
+    max-width: min(32.5rem, 100%);
+    margin: auto 0;
+  }
+
+  header {
+    align-items: center;
+    gap: .75rem;
+    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
+    display: flex;
+  }
+
+  .avatar {
+    aspect-ratio: 1;
+    background: #1a1918;
+    border: 1px solid #ffffff14;
+    border-radius: 50%;
+    flex-shrink: 0;
+    width: 2.5rem;
+    height: 2.5rem;
+    overflow: hidden;
+  }
+  .avatar img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  .handle {
+    font-family: var(--font-mono), "JetBrains Mono", monospace;
+    color: var(--sub);
+    font-size: .8125rem;
+  }
+
+  h1 {
+    color: var(--fg);
+    text-wrap: balance;
+    margin-bottom: 1rem;
+    font-size: clamp(1.0625rem, 1rem + .35vw, 1.25rem);
+    font-weight: 500;
+    line-height: 1.4;
+  }
+
+  p {
+    color: var(--sub);
+    text-wrap: pretty;
+    overflow-wrap: break-word;
+    margin-bottom: .9375rem;
+  }
+  p:last-child { margin-bottom: 0; }
+
+  .muted-note {
+    color: #6b6763;
+    margin-top: .25rem;
+    font-size: .8125rem;
+  }
+  .muted-note a {
+    color: #6b6763;
+    text-decoration-color: var(--dim);
+  }
+  .muted-note a:hover,
+  .muted-note a:focus-visible {
+    color: var(--link);
+    text-decoration-color: var(--sub);
+  }
+
+  .mono-stat {
+    font-family: var(--font-mono), "JetBrains Mono", monospace;
+    font-weight: 600;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: underline;
+    text-decoration-color: var(--dim);
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+    touch-action: manipulation;
+    transition: color .12s, text-decoration-color .12s;
+  }
+  a:hover, a:focus-visible {
+    color: var(--lh);
+    text-decoration-color: var(--sub);
+  }
+  a:active { color: var(--lh); opacity: .85; }
+
+  .inline-nowrap { white-space: nowrap; display: inline; }
+  @media (max-width: 24rem) { .inline-nowrap { white-space: normal; } }
+</style>
+</head>
+
+<body>
+<main>
+  <!-- LINKS: every underlined link below uses a placeholder (https://example.com/...). Replace each href with your own. -->
+  <div class="intro-block">
+
+    <header>
+      <div class="avatar">
+        <img src="https://avatars.githubusercontent.com/u/147871321?v=4" alt="Mayank" width="40" height="40">
+      </div>
+      <span class="handle">mayanksoni</span>
+    </header>
+
+    <h1>Hey, I'm Mayank.</h1>
+
+    <p>Improving <a href="https://example.com/dsa" target="_blank" rel="noreferrer">Skill</a> and chilling with friends by day, <a href="https://example.com/commits" target="_blank" rel="noreferrer">pushing commits</a> by night. Fueled by coffee and <span class="inline-nowrap"><a href="https://example.com/music" target="_blank" rel="noreferrer">music</a>.</span></p>
+
+    <p>I've shipped a lot of projects. Most notably, <span class="inline-nowrap"><a href="https://example.com/project-1" target="_blank" rel="noreferrer">Echo Music</a></span> (a viral hit) and <a href="https://example.com/project-2" target="_blank" rel="noreferrer">Net Bar</a>, a macOS network monitor.</p>
+
+    <p>Besides building projects, I've grown a strong presence across platforms. On <a href="https://example.com/github" target="_blank" rel="noreferrer">GitHub</a> I have <span class="mono-stat">2.3K</span> followers, <span class="mono-stat">2.6k</span> on <a href="https://example.com/x" target="_blank" rel="noreferrer">X</a>, lead a <a href="https://example.com/discord" target="_blank" rel="noreferrer">Discord community for Echo Music</a> with <span class="mono-stat">3.9K</span> members where we collaborate on making Echo Music better.</p>
+
+    <p>If you're an HR, here's my <span class="inline-nowrap"><a href="https://example.com/resume">resume</a>.</span></p>
+
+    <p>For contact, mail me at <span class="inline-nowrap"><a href="mailto:example@example.com">hello@mayanksoni@gmail.com</a>.</span></p>
+
+    <p class="muted-note">Please read this before messaging: <span class="inline-nowrap"><a href="https://example.com/nohello" target="_blank" rel="noreferrer">nohello.net</a>.</span></p>
+
+  </div>
+</main>
+</body>
+</html>

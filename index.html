@@ -3,198 +3,222 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0e0e0d">
+<meta name="theme-color" content="#000000">
 <title>Mayank Soni Portfolio</title>
-<meta name="description" content="Portfolio of Mayank Soni (Dev. Mayank Soni), a developer building open-source projects.">
+<meta name="description" content="Portfolio of Mayank Soni, a developer building open-source projects.">
 <link rel="icon" href="https://github.com/mayanksoni27.png">
 
-<!-- Fonts: Inter (body) + JetBrains Mono (mono) -->
+<!-- Fonts: Inter (normal text) + JetBrains Mono (code-jaisa text) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 
 <style>
+  /* =====================================================
+     1. SETTINGS  (rang, font, gap yahin se badlo)
+     ===================================================== */
   :root {
-    --bg: #000;
-    --fg: #fff;
-    --sub: #7a7672;
-    --dim: #2e2c2a;
-    --link: #c5bdb2;
-    --lh: #ede8e2;
-    --font-inter: "Inter", system-ui, sans-serif;
+    /* ---- Colors ---- */
+    --bg:        #000000;  /* page ka background */
+    --heading:   #d6d2cc;  /* bada text "Hey, I'm Mayank." */
+    --text:      #7a7672;  /* chhota paragraph text + mayanksoni handle */
+    --link:      #c5bdb2;  /* links ka rang */
+    --link-hover:#ede8e2;  /* link pe mouse le jao to ye rang */
+    --underline: #2e2c2a;  /* link ke neeche ki line */
+    --note:      #6b6763;  /* sabse neeche wala chhota note */
+
+    /* ---- Position ---- */
+    --top-gap: 20dvh;      /* screen ke top se kitna neeche content shuru ho.
+                              badhao = content neeche, ghatao = content upar */
+
+    /* ---- Width ---- */
+    --content-width: 32.5rem; /* content kitna chaudaa ho */
+
+    /* ---- Fonts ---- */
+    --font-main: "Inter", system-ui, sans-serif;
     --font-mono: "JetBrains Mono", monospace;
   }
 
-  *, :before, :after {
+  /* =====================================================
+     2. RESET  (browser ki default spacing hatata hai)
+     ===================================================== */
+  * {
     box-sizing: border-box;
-    -webkit-tap-highlight-color: transparent;
     margin: 0;
     padding: 0;
   }
 
-  html, body {
-    background: var(--bg);
-    width: 100%;
-    min-height: 100%;
-    color: var(--fg);
-  }
-
+  /* =====================================================
+     3. PAGE LAYOUT
+     ===================================================== */
   body {
-    font-family: var(--font-inter), "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    min-height: 100dvh;
-    padding-block:
-      max(clamp(1.75rem, 5dvh, 3.5rem), env(safe-area-inset-top, 0px))
-      max(clamp(1.75rem, 5dvh, 3.5rem), env(safe-area-inset-bottom, 0px));
-    padding-inline:
-      max(clamp(1.25rem, 5vw, 2.5rem), env(safe-area-inset-left, 0px))
-      max(clamp(1.25rem, 5vw, 2.5rem), env(safe-area-inset-right, 0px));
-    overflow-wrap: break-word;
-    -webkit-font-smoothing: antialiased;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    font-size: clamp(.9375rem, .9rem + .2vw, 1.03125rem);
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-main);
+    font-size: 1rem;
     line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100dvh;
+
+    /* content ko beech (left-right) mein rakhta hai */
     display: flex;
+    justify-content: center;
+
+    /* page ke chaaron taraf thodi jagah */
+    padding: 2rem 1.5rem;
   }
 
   main {
     width: 100%;
-    max-width: min(32.5rem, 100%);
-    margin: auto 0;
+    max-width: var(--content-width);
+    padding-top: var(--top-gap);   /* upar ka gap */
   }
 
+  /* =====================================================
+     4. TOP PART: photo + handle
+     ===================================================== */
   header {
-    align-items: center;
-    gap: .75rem;
-    margin-bottom: clamp(1.25rem, 3vw, 1.75rem);
     display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
   }
 
   .avatar {
-    aspect-ratio: 1;
-    background: #1a1918;
-    border: 1px solid #ffffff14;
-    border-radius: 50%;
-    flex-shrink: 0;
     width: 2.5rem;
     height: 2.5rem;
+    border-radius: 50%;        /* gol photo */
     overflow: hidden;
+    background: #1a1918;
+    border: 1px solid #ffffff14;
   }
+
   .avatar img {
-    object-fit: cover;
     width: 100%;
     height: 100%;
+    object-fit: cover;
     display: block;
   }
 
   .handle {
-    font-family: var(--font-mono), "JetBrains Mono", monospace;
-    color: var(--sub);
-    font-size: .8125rem;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
   }
 
+  /* =====================================================
+     5. TEXT
+     ===================================================== */
   h1 {
-      color: #d6d2cc;
-    text-wrap: balance;
-    margin-bottom: 1rem;
-    font-size: clamp(1.0625rem, 1rem + .35vw, 1.25rem);
+    color: var(--heading);
+    font-size: 1.2rem;
     font-weight: 500;
     line-height: 1.4;
+    margin-bottom: 1rem;
   }
 
   p {
-    color: var(--sub);
-    text-wrap: pretty;
-    overflow-wrap: break-word;
-    margin-bottom: .9375rem;
-  }
-  p:last-child { margin-bottom: 0; }
-
-  .muted-note {
-    color: #6b6763;
-    margin-top: .25rem;
-    font-size: .8125rem;
-  }
-  .muted-note a {
-    color: #6b6763;
-    text-decoration-color: var(--dim);
-  }
-  .muted-note a:hover,
-  .muted-note a:focus-visible {
-    color: var(--link);
-    text-decoration-color: var(--sub);
+    margin-bottom: 0.9375rem;   /* paragraphs ke beech ka gap */
   }
 
-  .mono-stat {
-    font-family: var(--font-mono), "JetBrains Mono", monospace;
+  /* numbers jaise followers count ke liye (code-jaisa font) */
+  .mono {
+    font-family: var(--font-mono);
     font-weight: 600;
   }
 
+  /* sabse neeche wala chhota note */
+  .note {
+    color: var(--note);
+    font-size: 0.8125rem;
+    margin-top: 0.25rem;
+  }
+
+  /* =====================================================
+     6. LINKS
+     ===================================================== */
   a {
     color: var(--link);
     text-decoration: underline;
-    text-decoration-color: var(--dim);
+    text-decoration-color: var(--underline);
     text-underline-offset: 3px;
-    overflow-wrap: anywhere;
-    touch-action: manipulation;
-    transition: color .12s, text-decoration-color .12s;
+    transition: color 0.15s;
   }
-  a:hover, a:focus-visible {
-    color: var(--lh);
-    text-decoration-color: var(--sub);
-  }
-  a:active { color: var(--lh); opacity: .85; }
 
-  .inline-nowrap { white-space: nowrap; display: inline; }
-  @media (max-width: 24rem) { .inline-nowrap { white-space: normal; } }
+  a:hover {
+    color: var(--link-hover);
+  }
+
+  /* note ke andar ke link ka rang alag (halka) */
+  .note a {
+    color: var(--note);
+  }
+  .note a:hover {
+    color: var(--link);
+  }
 </style>
 </head>
 
 <body>
 <main>
-  <!-- LINKS: every underlined link below uses a placeholder (https://example.com/...). Replace each href with your own. -->
-  <div class="intro-block">
 
-    <header>
-      <div class="avatar">
-        <img src="profile.jpg" alt="Mayank" width="40" height="40">
-      </div>
-      <span class="handle">mayanksoni</span>
-    </header>
+  <!-- ===== PHOTO + HANDLE =====
+       profile.jpg file index.html ke saath, same folder mein honi chahiye -->
+  <header>
+    <div class="avatar">
+      <img src="profile.jpg" alt="Mayank" width="40" height="40">
+    </div>
+    <span class="handle">mayanksoni</span>
+  </header>
 
-    <h1>Hey, I'm Mayank.</h1>
+  <!-- ===== BADA HEADING ===== -->
+  <h1>Hey, I'm Mayank.</h1>
 
-    <p>
-      Improving <a href="#" target="_blank">Skill</a> and chilling with friends by day, 
-      <a href="https://github.com/mayanksoni27" target="_blank">pushing commits</a> by night. Fueled by coffee and 
-      <a href="https://open.spotify.com/" target="_blank">music</a>.
-    </p>
+  <!-- ===== PARAGRAPH 1 =====
+       href="#" wale links abhi placeholder hain.
+       Apna asli link daalo, jaise href="https://example.com" -->
+  <p>
+    Improving <a href="#" target="_blank" rel="noopener noreferrer">Skill</a>
+    and chilling with friends by day,
+    <a href="https://github.com/mayanksoni27" target="_blank" rel="noopener noreferrer">pushing commits</a>
+    by night. Fueled by coffee and
+    <a href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer">music</a>.
+  </p>
 
-    <p>
-      I'm building a lot of projects. Most notably, <a href="#" target="_blank">Hide App</a>
-      and more <a href="#" target="_blank">Projects</a>. 
-    </p>
+  <!-- ===== PARAGRAPH 2: projects ===== -->
+  <p>
+    I'm building a lot of projects. Most notably,
+    <a href="#" target="_blank" rel="noopener noreferrer">Hide App</a>
+    and more
+    <a href="#" target="_blank" rel="noopener noreferrer">Projects</a>.
+  </p>
 
-    <p>
-      Besides building projects, I've grown a strong presence across platforms. On 
-      <a href="https://github.com/mayanksoni27" target="_blank">GitHub</a> I have <span class="mono">few</span> followers, and
-      <span class="mono">few</span> on <a href="https://x.com/mayanksoni127" target="_blank">X</a>, <!--lead a 
-      <a href="#" target="_blank">Discord community for Echo Music</a> with <span class="mono">3.9K</span> members 
-      where we collaborate on making Echo Music better.-->
-    </p>
+  <!-- ===== PARAGRAPH 3: followers =====
+       "few" ki jagah asli number likho, jaise <span class="mono">120</span> -->
+  <p>
+    Besides building projects, I've grown a strong presence across platforms.
+    On <a href="https://github.com/mayanksoni27" target="_blank" rel="noopener noreferrer">GitHub</a>
+    I have <span class="mono">few</span> followers, and
+    <span class="mono">few</span> on
+    <a href="https://x.com/mayanksoni127" target="_blank" rel="noopener noreferrer">X</a>.
+  </p>
 
-    <p>
-      If you're an HR, here's my <a href="mailto:hello.mayanksoni@gmail.com" target="_blank">email</a>.
-    </p>
+  <!-- ===== PARAGRAPH 4: contact ===== -->
+  <p>
+    If you're an HR, here's my
+    <a href="mailto:hello.mayanksoni@gmail.com">email</a>.
+  </p>
 
-    <p>
-      For contact, mail me at <a href="mailto:hello.mayanksoni@gmail.com" class="email">hello.mayanksoni@gmail.com</a>.
-    </p>
-    <p class="muted-note">
-      Please read this before messaging: <a href="https://nohello.net" target="_blank" rel="noopener noreferrer">nohello.net</a>.
-    </p>
-  </div>
+  <p>
+    For contact, mail me at
+    <a href="mailto:hello.mayanksoni@gmail.com">hello.mayanksoni@gmail.com</a>.
+  </p>
+
+  <!-- ===== SABSE NEECHE KA NOTE ===== -->
+  <p class="note">
+    Please read this before messaging:
+    <a href="https://nohello.net" target="_blank" rel="noopener noreferrer">nohello.net</a>.
+  </p>
+
 </main>
 </body>
 </html>

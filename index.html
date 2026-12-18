@@ -40,6 +40,17 @@
     --font-mono: "JetBrains Mono", monospace;
   }
 
+  /* light theme ke rang (jab data-theme="light" ho) */
+  :root[data-theme="light"] {
+    --bg: #ffffff;          /* light mode background */
+    --heading: #161616;     /* light mode heading */
+    --text: #5c5854;        /* light mode body text */
+    --link: #1f1f1f;        /* light mode link */
+    --link-hover: #000000;  /* light mode link hover */
+    --underline: #d4d0ca;   /* light mode underline */
+    --note: #787470;        /* light mode note */
+  }
+
   /* =====================================================
      2. RESET  (browser ki default spacing hatata hai)
      ===================================================== */
@@ -106,6 +117,19 @@
     font-size: 0.8125rem;
   }
 
+  /* header ke right side mein chhota theme button */
+  .theme-btn {
+    margin-left: auto;                /* button ko right kinare bhejta hai */
+    font-family: var(--font-mono);    /* mono font */
+    font-size: 0.75rem;               /* chhota size */
+    color: var(--link);                 /* text color */
+    background: transparent;          /* transparent bg */
+    border: 1px solid var(--underline); /* patla border */
+    border-radius: 999px;             /* pill shape */
+    padding: 0.2rem 0.65rem;          /* andar ki jagah */
+    cursor: pointer;                  /* pointer cursor */
+  }
+
   /* =====================================================
      5. TEXT
      ===================================================== */
@@ -169,6 +193,8 @@
       <img src="profile.jpg" alt="Mayank" width="40" height="40">
     </div>
     <span class="handle">mayanksoni</span>
+    <!-- dark/light theme toggle button -->
+    <button id="theme-toggle" class="theme-btn" type="button">Light</button>
   </header>
 
   <!-- ===== BADA HEADING ===== -->
@@ -221,5 +247,33 @@
   </p>
 
 </main>
+
+<!-- theme switch + localStorage save script -->
+<script>
+(function () {
+  var r = document.documentElement;                 /* <html> element */
+  var b = document.getElementById("theme-toggle");   /* theme button */
+
+  function setTheme(t) {
+    if (t === "light") {
+      r.setAttribute("data-theme", "light");         /* light mode on */
+      b.textContent = "Dark";                        /* button text badlo */
+    } else {
+      r.removeAttribute("data-theme");               /* default dark mode */
+      b.textContent = "Light";                       /* button text badlo */
+    }
+  }
+
+  /* saved theme padho, warna default dark rakho */
+  setTheme(localStorage.getItem("theme") === "light" ? "light" : "dark");
+
+  /* click pe light/dark toggle aur save karo */
+  b.addEventListener("click", function () {
+    var next = r.getAttribute("data-theme") === "light" ? "dark" : "light";
+    setTheme(next);
+    localStorage.setItem("theme", next);
+  });
+})();
+</script>
 </body>
 </html>

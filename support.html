@@ -1,44 +1,60 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
+  <!-- UTF-8 encoding so Hindi and English characters render properly -->
   <meta charset="UTF-8" />
+  <!-- Responsive viewport with safe-area support for notches and mobile scaling -->
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <!-- Browser tab title -->
   <title>Mayank — Support My Work</title>
+
   <style>
+    /* Include padding and border inside width/height calculations */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    /* Clip horizontal overflow to prevent accidental sideways scrolling */
     html { overflow-x: clip; }
+
+    /* Base page theme, typography, viewport height, and top spacing */
     body {
       background-color: #000000;
       color: #f4f4f5;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
       min-height: 100dvh;
       width: 100%;
       overflow-x: clip;
-      padding: 60px 20px;
+      /* Extra top padding so the profile sits lower on desktop */
+      padding: clamp(64px, 14vh, 140px) 20px 60px;
       line-height: 1.5;
     }
+
+    /* Centered content wrapper capped at 520px */
     .container { width: 100%; max-width: 520px; min-width: 0; margin: 0 auto; }
 
-    /* Profile Section */
+    /* Horizontal row for avatar image and handle */
     .profile { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; min-width: 0; }
+    /* Circular avatar locked from shrinking in flex layouts */
     .avatar {
       width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
       object-fit: cover; border: 1px solid #27272a; display: block; overflow: hidden;
     }
+    /* Monospace handle with ellipsis truncation on narrow screens */
     .handle {
       color: #a1a1aa; font-family: monospace; font-size: 14px;
       min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
     }
+    /* Main greeting heading */
     h1 { font-size: 28px; font-weight: 700; margin-bottom: 10px; overflow-wrap: break-word; }
+    /* Short intro bio paragraph */
     .bio { color: #a1a1aa; font-size: 15px; margin-bottom: 40px; overflow-wrap: break-word; }
 
-    /* Section Title */
+    /* Uppercase section label above support cards */
     .section-title {
       font-size: 12px; letter-spacing: 0.1em; color: #71717a;
       text-transform: uppercase; margin-bottom: 16px; font-family: monospace;
     }
 
-    /* Support Cards */
+    /* Support method card layout */
     .card {
       background: #0f0f11;
       border: 1px solid #27272a;
@@ -52,16 +68,20 @@
       min-width: 0;
       transition: border-color 0.2s;
     }
+    /* Highlight card border on hover */
     .card:hover { border-color: #3f3f46; }
+    /* Left column inside a card for title and address/handle */
     .card-info { min-width: 0; flex: 1 1 auto; }
     .card-title { font-size: 15px; font-weight: 600; margin-bottom: 2px; color: #f4f4f5; }
+    /* Truncated subtitle for UPI IDs, URLs, or wallet addresses */
     .card-sub {
       font-size: 12px; color: #71717a; font-family: monospace;
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
 
-    /* Buttons */
+    /* Action button group (Visit, Copy, QR) */
     .actions { display: flex; gap: 8px; flex-shrink: 0; flex-wrap: wrap; }
+    /* Primary solid button */
     .btn {
       background: #f4f4f5; color: #09090b;
       border: none; border-radius: 6px;
@@ -72,56 +92,63 @@
       transition: opacity 0.2s;
     }
     .btn:hover { opacity: 0.85; }
+    /* Secondary outlined button */
     .btn-outline {
       background: transparent; color: #f4f4f5;
       border: 1px solid #3f3f46;
     }
     .btn-outline:hover { background: #18181b; opacity: 1; }
 
-    /* QR Modal */
+    /* Fullscreen dark backdrop for the QR popup (hidden by default) */
     .modal {
       display: none; position: fixed; inset: 0;
       background: rgba(0, 0, 0, 0.8);
       justify-content: center; align-items: center; z-index: 100;
       padding: 16px;
     }
+    /* Show modal when toggled active */
     .modal.active { display: flex; }
+    /* Centered dialog box inside the QR modal */
     .modal-box {
       background: #18181b; border: 1px solid #27272a;
       border-radius: 12px; padding: 24px; text-align: center;
       max-width: 300px; width: 100%;
     }
+    /* QR image container */
     .modal-box img {
       width: 180px; height: 180px; max-width: 100%; border-radius: 8px;
       margin: 14px 0; background: #fff; padding: 6px;
     }
+    /* Raw payload or address shown beneath the QR code */
     .modal-box p { font-size: 12px; color: #a1a1aa; overflow-wrap: anywhere; margin-bottom: 16px; }
 
+    /* Mobile overrides for screens 600px and narrower */
     @media (max-width: 600px) {
-      body { padding: 32px 16px; }
-      h1 {
-        font-size: clamp(1.75rem, 8.5vw, 2.35rem);
-        line-height: 1.15;
-        letter-spacing: -0.02em;
-      }
+      /* Keep profile pushed down slightly on phones with tighter side margins */
+      body { padding: clamp(56px, 12vh, 96px) 16px 36px; }
+      /* Stack card buttons below the info text */
       .card { flex-direction: column; align-items: stretch; padding: 14px 16px; }
       .actions { width: 100%; }
+      /* Equal-width full-row buttons with centered labels */
       .actions .btn { flex: 1 1 0; width: 100%; justify-content: center; text-align: center; }
     }
   </style>
 </head>
 <body>
   <div class="container">
+    <!-- Profile avatar and handle -->
     <div class="profile">
       <img class="avatar" src="profile.jpg" alt="Mayank Soni" />
       <span class="handle">mayanksoni</span>
     </div>
+
+    <!-- Heading and bio -->
     <h1>Hi, I'm Mayank</h1>
     <p class="bio">Thanks for stopping by. Every coffee, sponsorship, or share keeps the projects going.</p>
 
     <div class="section-title">Support My Work</div>
 
-    <!-- UPI / GPay -->
+    <!-- UPI / GPay card: copy handle or open UPI payment QR -->
     <div class="card">
       <div class="card-info">
         <div class="card-title">UPI / GPay</div>
@@ -133,7 +160,7 @@
       </div>
     </div>
 
-    <!-- PayPal -->
+    <!-- PayPal card: open link, copy URL, or show QR -->
     <div class="card">
       <div class="card-info">
         <div class="card-title">PayPal</div>
@@ -146,7 +173,7 @@
       </div>
     </div>
 
-    <!-- GitHub Sponsors -->
+    <!-- GitHub Sponsors card -->
     <div class="card">
       <div class="card-info">
         <div class="card-title">GitHub Sponsors</div>
@@ -157,7 +184,7 @@
       </div>
     </div>
 
-    <!-- Ko-fi -->
+    <!-- Ko-fi card -->
     <div class="card">
       <div class="card-info">
         <div class="card-title">Ko-fi</div>
@@ -168,7 +195,7 @@
       </div>
     </div>
 
-    <!-- Ethereum: असली एड्रेस हो तो डालें, वरना यह पूरा div हटा दें -->
+    <!-- Ethereum card: replace YOUR_ETH_ADDRESS with a real address or remove the card -->
     <div class="card">
       <div class="card-info">
         <div class="card-title">Ethereum</div>
@@ -181,10 +208,11 @@
     </div>
   </div>
 
-  <!-- QR Popup -->
+  <!-- QR popup modal: clicking backdrop closes it, inner clicks stop propagation -->
   <div class="modal" id="qrModal" onclick="closeQR()">
     <div class="modal-box" onclick="event.stopPropagation()">
       <h3 id="qrTitle">Scan QR</h3>
+      <!-- Fallback alt text if the QR image fails to load -->
       <img id="qrImg" src="" alt="QR Code" onerror="this.alt='QR लोड नहीं हो सका';" />
       <p id="qrAddress"></p>
       <button class="btn" onclick="closeQR()">Close</button>
@@ -192,6 +220,7 @@
   </div>
 
   <script>
+    /* Copies text to clipboard and temporarily shows "Copied!" on the button */
     function copyText(text, btn) {
       navigator.clipboard.writeText(text).then(() => {
         const oldText = btn.innerText;
@@ -200,6 +229,7 @@
       });
     }
 
+    /* Populates and opens the QR modal using the qrserver image API */
     function showQR(title, data) {
       document.getElementById("qrTitle").innerText = title;
       document.getElementById("qrAddress").innerText = data;
@@ -210,6 +240,7 @@
       document.getElementById("qrModal").classList.add("active");
     }
 
+    /* Closes the QR modal */
     function closeQR() {
       document.getElementById("qrModal").classList.remove("active");
     }

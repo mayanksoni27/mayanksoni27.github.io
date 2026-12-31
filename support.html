@@ -195,18 +195,18 @@
       </div>
     </div>
 
-    <!-- Ethereum card: replace YOUR_ETH_ADDRESS with a real address or remove the card -->
-    <div class="card">
-      <div class="card-info">
-        <div class="card-title">Ethereum</div>
-        <div class="card-sub">YOUR_ETH_ADDRESS</div>
-      </div>
-      <div class="actions">
-        <button class="btn" onclick="copyText('YOUR_ETH_ADDRESS', this)">Copy</button>
-        <button class="btn btn-outline" onclick="showQR('Ethereum', 'YOUR_ETH_ADDRESS')">QR</button>
-      </div>
-    </div>
+    <!-- Discord card: open link, copy username, or show QR -->
+<div class="card">
+  <div class="card-info">
+    <div class="card-title">Discord</div>
+    <div class="card-sub">mayanksoni27</div>
   </div>
+  <div class="actions">
+    <a class="btn" href="https://discord.com/users/mayanksoni27" target="_blank" rel="noopener noreferrer">Visit ↗</a>
+    <button class="btn btn-outline" onclick="copyText('mayanksoni27', this)">Copy</button>
+    <button class="btn btn-outline" onclick="showQR('Discord', 'https://discord.com/users/mayanksoni27')">QR</button>
+  </div>
+</div>
 
   <!-- QR popup modal: clicking backdrop closes it, inner clicks stop propagation -->
   <div class="modal" id="qrModal" onclick="closeQR()">
